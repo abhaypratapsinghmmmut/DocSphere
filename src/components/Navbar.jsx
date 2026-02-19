@@ -4,6 +4,7 @@ import { useLocation, useNavigate, Link } from 'react-router-dom'
 import { useClerk } from '@clerk/clerk-react'
 import logo from '../assets/logo.png'
 
+// hello thi is  the navbar for this website 
 
 
 const STORAGE_KEY = "doctorToken_v1";
